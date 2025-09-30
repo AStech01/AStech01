@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Huzaif  
+# 👋 Hi there, I'm sabith 
 
 💻 **MERN Stack Developer** | 🚀 Full-Stack Adventurer  
 
@@ -8,7 +8,7 @@
 - 🔭 I’m currently working on **Mern Stack Developer**  
 - 👯 Looking to collaborate on **Front-End & Back-End Projects**  
 - 🌱 Currently having fun with **Web Development**  
-- 📧 Reach me: **dev.ahamedsabith12345@gmail.com**  
+- 📧 Reach me: **ahamedsabith12345@gmail.com**  
 - 💬 Ask me about **Technologies & Web Development**  
 - ⚡ Fun fact: 🌐 *Jumping between frontend animations and backend APIs like it’s a parkour course*  
 - 😃 Pronouns: **He/Him**  
@@ -42,9 +42,9 @@
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&theme=tokyonight&hide_border=true&layout=compact)  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AStech01&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)  
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AStech01&theme=tokyonight&hide_border=true)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AStech01&theme=tokyonight&hide_border=true&layout=compact)  
 
 ---
 
@@ -54,6 +54,6 @@
 ---
 
 ## 🔝 Top Contributed Repo
-![Top Repo](https://github-contributor-stats.vercel.app/api?username=your-username&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)  
+![Top Repo](https://github-contributor-stats.vercel.app/api?username=AStech01&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)  
 
 ---
